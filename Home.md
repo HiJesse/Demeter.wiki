@@ -6,7 +6,7 @@ Demeter是一个CMS系统, 提供用户体系以及App项目相关内容管理. 
 | Rxjs | 构建流式应用 |
 | MySQL | 使用MySQL作为数据持久化容器 |
 | Express | 基于nodejs的Web后端开发框架 |
-| JWT | 使用JWT实现前后端分离 |
+| JWT | 使用JWT实现前后端校验 |
 | React | 构建前端框架 |
 | react-router | 控制前端路由 |
 | Redux | 管理React的状态流 |
